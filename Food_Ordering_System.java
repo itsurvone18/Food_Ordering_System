@@ -7,7 +7,10 @@ public class Food_Ordering_System {
         new Dessert(1, "Matcha Doughnut", 85, 10),
         new Dessert(2, "Cookies & Cream", 90, 10),
         new Drink(3, "Dino Milo", 75, 12),
-        new Drink(4, "Dark Choco Overload", 90, 10)
+        new Drink(4, "Dark Choco Overload", 90, 10),
+        new Meal(5, "Fried Rice", 70, 15),
+        new Meal(6, "Crispy Chicken", 120, 12),
+        new Meal(7, "Siomai", 60, 20)
     };
 
     public static void main(String[] args) {
@@ -116,6 +119,18 @@ class Drink extends Product {
     @Override
     void show() {
         System.out.println(getId() + ". [Drink] " + getName()
+                + " - PHP " + getPrice() + " | Stock: " + getStock());
+    }
+}
+
+class Meal extends Product {
+    Meal(int id, String name, double price, int stock) {
+        super(id, name, price, stock);
+    }
+
+    @Override
+    void show() {
+        System.out.println(getId() + ". [Meal] " + getName()
                 + " - PHP " + getPrice() + " | Stock: " + getStock());
     }
 }
