@@ -8,9 +8,9 @@ public class Food_Ordering_System {
         new Dessert(2, "Cookies & Cream", 90, 10),
         new Drink(3, "Dino Milo", 75, 12),
         new Drink(4, "Dark Choco Overload", 90, 10),
-        new Meal(5, "Fried Rice", 70, 15),
-        new Meal(6, "Crispy Chicken", 120, 12),
-        new Meal(7, "Siomai", 60, 20)
+        new Meal(5, "Fried Rice", 30, 15),
+        new Meal(6, "Crispy Chicken", 65, 12),
+        new Meal(7, "Siomai", 20, 20)
     };
 
     public static void main(String[] args) {
