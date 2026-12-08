@@ -10,7 +10,9 @@ public class Food_Ordering_System {
         new Drink(4, "Dark Choco Overload", 90, 10),
         new Meal(5, "Fried Rice", 30, 15),
         new Meal(6, "Crispy Chicken", 65, 12),
-        new Meal(7, "Siomai", 20, 20)
+        new Meal(7, "Siomai", 20, 20),
+        new Dessert(8, "Fruit Salad", 60, 12),
+        new Meal(9, "Ginaling", 80, 10)
     };
 
     public static void main(String[] args) {
