@@ -1,0 +1,3 @@
+interface Orderable {
+    double getTotal();
+}
