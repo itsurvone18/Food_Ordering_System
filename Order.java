@@ -1,4 +1,6 @@
-class Order implements Orderable {
+class Order implements Orderable 
+
+{
     private Product[] items;
     private int[] quantities;
     private int count;
@@ -9,14 +11,17 @@ class Order implements Orderable {
         count = 0;
     }
 
-    void add(Product product, int quantity) {
+    void add(Product product, int quantity) 
+    
+    {
         int position = -1;
 
         for (int i = 0; i < count; i++) {
             if (items[i].getId() == product.getId()) {
                 position = i;
                 break;
-            }
+    }
+            
         }
 
         if (position == -1) {
@@ -24,14 +29,18 @@ class Order implements Orderable {
             items[count] = product;
             quantities[count] = 0;
             count++;
-        }
+         }
 
         quantities[position] += quantity;
         product.reduceStock(quantity);
     }
 
+    
     @Override
-    public double getTotal() {
+    
+    public double getTotal() 
+    
+    {
         double total = 0;
 
         for (int i = 0; i < count; i++) {
